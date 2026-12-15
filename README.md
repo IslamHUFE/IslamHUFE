@@ -84,6 +84,9 @@
   <img src="./imgs/simulide.png" width="50" alt="simulide">
   <img src="./imgs/Labview.png" width="50" alt="Labview">
   <img src="./imgs/FreeCAD.webp" width="50" alt="FreeCAD">
+  <img src="./imgs/tools/openems.png" height="40" alt="openEMS">
+  <img src="./imgs/tools/elmerfem.png" height="40" alt="ElmerFEM">
+  <img src="./imgs/tools/betterspice.png" height="40" alt="BetterSPICE">
 </div>
 
 
@@ -103,6 +106,5 @@
   <img src="https://raw.githubusercontent.com/IslamHUFE/IslamHUFE/languages-output/languages.svg?locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true&order=2" height="150" alt="languages graph"  />
 </div>
 -->
-
 
 
