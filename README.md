@@ -34,7 +34,7 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 <p>
   <img height="42" src="imgs/tools/kicad.png" alt="KiCad">&nbsp;
   <img height="42" src="imgs/tools/stm32cubemx.png" alt="STM32CubeMX">&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/cadence-virtuoso-dark.png"><img height="42" src="imgs/tools/cadence-virtuoso.png" alt="Cadence Virtuoso"></picture>&nbsp;
+  <img height="42" src="imgs/tools/cadence-virtuoso.png" alt="Cadence Virtuoso">&nbsp;
   <img height="42" src="imgs/tools/freecad.png" alt="FreeCAD">&nbsp;
   <img height="42" src="imgs/tools/atmel-studio.png" alt="Atmel Studio">&nbsp;
   <img height="42" src="imgs/tools/arduino.png" alt="Arduino IDE">&nbsp;
@@ -44,7 +44,7 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 **Simulation & analysis**
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/ltspice-dark.png"><img height="42" src="imgs/tools/ltspice.png" alt="LTspice"></picture>&nbsp;
+  <img height="42" src="imgs/tools/ltspice.png" alt="LTspice">&nbsp;
   <img height="42" src="imgs/tools/multisim.png" alt="Multisim">&nbsp;
   <img height="42" src="imgs/tools/proteus.png" alt="Proteus">&nbsp;
   <img height="42" src="imgs/tools/qucs.png" alt="Qucs">&nbsp;
@@ -52,8 +52,8 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 </p>
 <p>
   <img height="42" src="imgs/tools/betterspice.png" alt="BetterSPICE">&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/openems-dark.png"><img height="42" src="imgs/tools/openems.png" alt="openEMS"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/elmerfem-dark.png"><img height="42" src="imgs/tools/elmerfem.png" alt="ElmerFEM"></picture>&nbsp;
+  <img height="42" src="imgs/tools/openems.png" alt="openEMS">&nbsp;
+  <img height="42" src="imgs/tools/elmerfem.png" alt="ElmerFEM">&nbsp;
   <img height="42" src="imgs/tools/simulink.png" alt="Simulink">&nbsp;
   <img height="42" src="imgs/tools/labview.png" alt="LabVIEW">
 </p>
@@ -87,12 +87,12 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 <p>
   <img height="42" src="imgs/tools/debian.png" alt="Debian">&nbsp;
   <img height="42" src="imgs/tools/ubuntu.png" alt="Ubuntu">&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/kali-linux-dark.png"><img height="42" src="imgs/tools/kali-linux.png" alt="Kali Linux"></picture>&nbsp;
+  <img height="42" src="imgs/tools/kali-linux.png" alt="Kali Linux">&nbsp;
   <img height="42" src="imgs/tools/arch.png" alt="Arch Linux">&nbsp;
   <img height="42" src="imgs/tools/windows.png" alt="Windows">
   <img height="42" src="imgs/tools/docker.png" alt="Docker">&nbsp;
   <img height="42" src="imgs/tools/vmware.png" alt="VMware">&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="imgs/tools/virt-manager-dark.png"><img height="42" src="imgs/tools/virt-manager.png" alt="Virtual Machine Manager (QEMU/KVM)"></picture>
+  <img height="42" src="imgs/tools/virt-manager.png" alt="Virtual Machine Manager (QEMU/KVM)">
 </p>
 
 **Also in the toolbox**
