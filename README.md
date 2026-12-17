@@ -51,7 +51,6 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
   <img height="42" src="imgs/tools/simulide.png" alt="SimulIDE">
 </p>
 <p>
-  <img height="42" src="imgs/tools/betterspice.png" alt="BetterSPICE">&nbsp;
   <img height="42" src="imgs/tools/openems.png" alt="openEMS">&nbsp;
   <img height="42" src="imgs/tools/elmerfem.png" alt="ElmerFEM">&nbsp;
   <img height="42" src="imgs/tools/simulink.png" alt="Simulink">&nbsp;
