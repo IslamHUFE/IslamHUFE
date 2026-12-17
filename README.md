@@ -115,7 +115,6 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 | **[EV Charger PCB & Framework](https://github.com/IslamHUFE/EV-Charger-PCB-and-Framework)** | Multi-sheet KiCad design covering power input, power channel, output, MCU, sensors, monitoring and manual control, with STM32CubeMX configuration. Fabrication in progress. |
 | **[ROV-1 PCB](https://github.com/IslamHUFE/ROV-1-PCB)** | Power distribution and control hardware for the Atlantis ROV, from schematic to routed board. |
 | **[Buck Converter](https://github.com/IslamHUFE/Buck-converter)** | Two-layer discrete buck converter with NE555 PWM control, IRF4905 P-channel MOSFET and 1N5822 Schottky diode. Fabricated and working. |
-| **[Ethernet Switch](https://github.com/IslamHUFE/Ethernet-Switch)** | KiCad design for a multi-port Ethernet switch, built around a VSC7426 switch IC and ISSI SDRAM with imported footprints and symbols. |
 
 ## Certifications
 
