@@ -65,7 +65,7 @@ Interested in aerospace, wireless communications, Linux distributions and cybers
 <p>
   <img height="42" src="imgs/tools/openems.png" alt="openEMS">&nbsp;
   <img height="42" src="imgs/tools/elmerfem.png" alt="ElmerFEM">&nbsp;
-  <img height="42" src="imgs/tools/betterspice.png" alt="BetterSPICE">&nbsp;
+  <img height="42" src="imgs/tools/betterspice-white.png" alt="BetterSPICE">&nbsp;
   <img height="42" src="imgs/tools/simulink.png" alt="Simulink">&nbsp;
   <img height="42" src="imgs/tools/labview.png" alt="LabVIEW">
 </p>
