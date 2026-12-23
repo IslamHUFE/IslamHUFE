@@ -17,15 +17,27 @@ PCB design &middot; hardware &middot; signal integrity</p>
   <a href="https://open.spotify.com/user/31ssdacyneifhxs7r3hhshjgkpwq" title="Spotify"><img height="30" src="imgs/social/spotify.svg" alt="Spotify"></a>
 </p>
 
+<p>
+  <b>Available for work</b> &mdash; PCB design and hardware roles, and freelance board work.<br>
+  <a href="https://www.upwork.com/freelancers/~01ded56ed9a158806f"><b>Hire me on Upwork</b></a> &nbsp;&middot;&nbsp; <a href="mailto:islam.my01@gmail.com">islam.my01@gmail.com</a>
+</p>
+
 </div>
 
 ---
 
-I design multi-layer boards in KiCad, from schematic and stack-up through layout, routing and design for manufacturing, and I run the simulation work behind them: signal integrity, EMI/EMC, and thermal or mechanical checks with open-source tools.
+I design PCBs in KiCad and take them from schematic to a fabrication package: schematic capture, component and footprint selection, stack-up, layout and routing, then the Gerbers, drill files, BOM and pick-and-place data a fab house needs. I work on multi-layer boards, and I check designs before sending them out with signal-integrity and EMI/EMC analysis in open-source tools.
+
+I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC design instructor** at IEEE-HSB ComSoc, and the **hardware head** of the Atlantis ROV team that competed at MATE ROV Egypt 2026. I study Electronics &amp; Communications Engineering at the Faculty of Engineering in Helwan, Capital University.
 
 Interested in aerospace, wireless communications, Linux distributions and cybersecurity, and always picking up new tools.
 
-I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC design instructor** at IEEE-HSB ComSoc, and the **hardware head** of the Atlantis ROV team that competed at MATE ROV Egypt 2026. I study Electronics &amp; Communications Engineering at the Faculty of Engineering in Helwan, Capital University.
+## What I do
+
+- **Schematic to fabrication package** &mdash; capture, stack-up, layout and routing in KiCad, with the Gerbers, drill files, BOM and pick-and-place a fab house needs.
+- **Multi-layer boards** &mdash; four- and six-layer designs, from an RP2040 devkit to a machine-mounted vibration analyzer with its own FreeCAD enclosure.
+- **Signal integrity and EMI/EMC** &mdash; pre- and post-layout checks in openEMS, ElmerFEM (thermal and mechanical too) and LTspice, plus [Moon SI Analyzer](https://github.com/IslamHUFE/Signal-Integrity-Analyzer) for S-parameters, TDR and eye diagrams.
+- **Bring-up and documentation** &mdash; I teach PCB design and manufacturing, so boards come with readable schematics, test points and notes.
 
 ## Tools
 
@@ -53,6 +65,7 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 <p>
   <img height="42" src="imgs/tools/openems.png" alt="openEMS">&nbsp;
   <img height="42" src="imgs/tools/elmerfem.png" alt="ElmerFEM">&nbsp;
+  <img height="42" src="imgs/tools/betterspice.png" alt="BetterSPICE">&nbsp;
   <img height="42" src="imgs/tools/simulink.png" alt="Simulink">&nbsp;
   <img height="42" src="imgs/tools/labview.png" alt="LabVIEW">
 </p>
@@ -126,17 +139,13 @@ I'm a **PCB design and manufacturing instructor** at San3a Tech, an **analog IC 
 | [Analog IC Design](certifications/Analog%20IC.pdf) (15 h 41 m) | &mdash; | Sep 2025 |
 | [Microcontroller-Based Systems](certifications/Microelectronics%20systems%20%28NTI%29.pdf) (120 h) | NTI / ITIDA | Jul 2025 |
 | [MATE ROV Egypt 2026](certifications/MATE%20Egypt%202026.pdf) | MATE, Team ATLANTIS.CO | Apr 2026 |
-| Cloud Fundamentals | ITI summer training | &mdash; |
-| [MATLAB Onramp](certifications/MATLAB%20Onramp.pdf) | MathWorks | Sep 2025 |
-| [Simulink Onramp](certifications/Simulink%20Onramp.pdf) | MathWorks | Sep 2025 |
-| [Introduction to Git](certifications/Introduction%20to%20Git.pdf) | DataCamp | Feb 2026 |
-| [Intermediate Git](certifications/Intermediate%20Git.pdf) | DataCamp | Feb 2026 |
-| [Getting Started with Deep Learning](certifications/DeepLearning.jpeg) | NVIDIA | &mdash; |
-| [Certificate of appreciation, academic achievement](certifications/We1.jpeg) | WE | &mdash; |
+
+Also in the folder: Cloud Fundamentals (ITI summer training), [MATLAB Onramp](certifications/MATLAB%20Onramp.pdf) and [Simulink Onramp](certifications/Simulink%20Onramp.pdf) (MathWorks), [Introduction to Git](certifications/Introduction%20to%20Git.pdf) and [Intermediate Git](certifications/Intermediate%20Git.pdf) (DataCamp), [Getting Started with Deep Learning](certifications/DeepLearning.jpeg) (NVIDIA), and a [certificate of appreciation for academic achievement](certifications/We1.jpeg) (WE).
 
 ## Reach me
 
+- **Available for:** PCB design and hardware roles, and freelance board work &mdash; remote, Cairo time (UTC+2)
+- **Upwork:** [islam-tarek](https://www.upwork.com/freelancers/~01ded56ed9a158806f)
 - **Email:** [islam.my01@gmail.com](mailto:islam.my01@gmail.com)
-- **WhatsApp:** [+20 155 114 0777](https://wa.me/201551140777)
 - **LinkedIn:** [islamhufe](https://www.linkedin.com/in/islamhufe/)
 - **CV:** [Islam Tarek Moawad (PDF)](portfolio%20and%20CV/Islam%20Tarek%20Moawad.pdf)
