@@ -148,4 +148,5 @@ Also in the folder: Cloud Fundamentals (ITI summer training), [MATLAB Onramp](ce
 - **Upwork:** [islam-tarek](https://www.upwork.com/freelancers/~01ded56ed9a158806f)
 - **Email:** [islam.my01@gmail.com](mailto:islam.my01@gmail.com)
 - **LinkedIn:** [islamhufe](https://www.linkedin.com/in/islamhufe/)
+- Portfolio: https://islamhufe.github.io
 - **CV:** [Islam Tarek Moawad (PDF)](portfolio%20and%20CV/Islam%20Tarek%20Moawad.pdf)
